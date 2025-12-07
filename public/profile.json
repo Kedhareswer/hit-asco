@@ -1,0 +1,100 @@
+{
+  "profile": {
+    "name": "Hitheswar Naidu",
+    "location": "Madanapalle, Andhra Pradesh",
+    "phone": "9346434149",
+    "email": "hitheswar.26@gmail.com",
+    "linkedin": "www.linkedin.com/in/hitheswar-naidu",
+    "github": "github.com/HitheswarNaidu"
+  },
+  "training": [
+    {
+      "duration": "Jun 2024 - Jul 2024",
+      "course": "Complete Machine Learning & Data Science Program",
+      "institution": "GeeksforGeeks",
+      "skills": [
+        "data analysis",
+        "machine learning algorithms",
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "EDA",
+        "Supervised Learning",
+        "Unsupervised Learning"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Covid-19 Dashboard",
+      "duration": "Aug 2024 - Sep 2024",
+      "tools": ["Tableau", "Data Visualisation"],
+      "description": "Designed an interactive COVID-19 dashboard using Tableau. Processed and visualized a dataset containing 650,001 rows and 19 columns to track regional case variations and statistical trends.",
+      "tasks": [
+        "Used filters, maps, graphs, and histograms to represent the impact of the pandemic dynamically"
+      ]
+    },
+    {
+      "name": "Sales Dashboard",
+      "duration": "Aug 2024 - Sep 2024",
+      "tools": ["Tableau", "Excel", "Data Analysis & Visualisation"],
+      "description": "Created an interactive Tableau dashboard to analyse Nike's sales data. Processed 9,360+ transactions to identify key sales trends and insights.",
+      "tasks": [
+        "Analysed product and retailer performance to highlight top-selling items",
+        "Examined sales channel efficiency, emphasizing in-store vs. online sales",
+        "Identified seasonal trends to optimize marketing and inventory planning"
+      ]
+    },
+    {
+      "name": "Exploratory Data Analysis on Video Game Sales",
+      "duration": "Jun 2024 - Jul 2024",
+      "tools": ["Python", "Data Analysis & Visualisation"],
+      "description": "Conducted an in-depth exploratory data analysis (EDA) on video game sales data. Imported, cleaned, and analysed the dataset to identify trends in sales across platforms, genres, and regions.",
+      "tasks": [
+        "Used python libraries like Pandas, Matplotlib, and Seaborn for data visualisation",
+        "Created bar plots and statistical summaries to uncover key insights"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "R Programming",
+      "institution": "John Hopkins University (Coursera)",
+      "date": "May 2024"
+    },
+    {
+      "name": "Excel skills for Data Analytics and Visualisation",
+      "institution": "Macquaire University (Coursera)",
+      "date": "Apr 2024"
+    }
+  ],
+  "technicalSkills": {
+    "languages": ["C++", "Java", "Python", "C", "R"],
+    "technologies": ["HTML", "CSS", "MySQL", "Microsoft Excel", "Tableau"],
+    "skills": ["Data Manipulation & Analysis", "Data Visualisation", "Data Cleaning & Processing"]
+  },
+  "education": [
+    {
+      "institution": "Lovely Professional University",
+      "location": "Punjab",
+      "degree": "Computer Science and Engineering",
+      "duration": "2022 - Present"
+    },
+    {
+      "institution": "Sri Siddartha Junior college",
+      "location": "Madanapalle, Andhra Pradesh",
+      "degree": "12th with Maths",
+      "percentage": "72",
+      "duration": "2020 - 2022"
+    },
+    {
+      "institution": "Vijaya Bharathi English Medium High School",
+      "location": "Madanapalle, Andhra Pradesh",
+      "degree": "10th with Science",
+      "cgpa": "10",
+      "duration": "2019 - 2020"
+    }
+  ]
+}
