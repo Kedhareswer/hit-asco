@@ -15,12 +15,11 @@ export const Recognition = () => {
             muted 
             loop 
             playsInline
-            poster="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2000"
-            className="w-full h-full object-cover opacity-60 grayscale contrast-125 mix-blend-multiply"
+            poster="/certies.png"
+            className="w-full h-full object-cover"
          >
-            <source src="https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-a-circuit-board-97-large.mp4" type="video/mp4" />
+            <source src="/certies.mp4" type="video/mp4" />
          </video>
-         <div className="absolute inset-0 bg-[#D4D4D4]/40 mix-blend-multiply"></div>
       </div>
 
       <div className="min-h-screen p-8 md:p-12 relative z-10">

@@ -97,6 +97,11 @@ export const profileData = {
       role: "12th Grade (Maths)",
       institution: "Sri Siddartha Junior College",
       year: "2020-2022"
+    },
+    {
+      role: "Matriculation",
+      institution: "Vijaya Bharathi English Medium High School",
+      year: "2019-2020"
     }
   ]
 };

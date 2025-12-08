@@ -1,6 +1,5 @@
 import { Layout } from '../components/Layout';
 import { MaskText } from '../components/Reveal';
-import { Character } from '../components/Character';
 import { profileData } from '../data/profile';
 import { motion } from 'framer-motion';
 
@@ -30,7 +29,7 @@ const DataDots = () => (
 );
 
 const MarqueeItem = ({ children }: { children: React.ReactNode }) => (
-    <div className="flex items-center gap-12 md:gap-24 px-6 md:px-12 text-dim-grey opacity-70 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+    <div className="flex items-center gap-6 md:gap-10 px-4 md:px-8 text-dim-grey/80 hover:text-jet-black transition-colors duration-300">
         {children}
     </div>
 );
@@ -52,50 +51,43 @@ export const Cover = () => {
   );
 
   return (
-    <section id="cover" className="min-h-screen bg-off-white text-jet-black flex flex-col pt-32 pb-12 relative overflow-hidden">
-      {/* Background Noise/Character */}
-      <div className="absolute top-10 right-10 z-0 opacity-50 scale-75 md:scale-100">
-         <Character />
-      </div>
+    <section id="cover" className="bg-off-white text-jet-black pt-16 md:pt-20 pb-4 relative overflow-hidden">
 
-      <Layout className="h-full flex-grow relative z-10 flex flex-col justify-center">
+      <Layout className="relative z-10">
         {/* Main Editorial Text */}
-        <div className="col-span-12 md:col-span-10 md:col-start-1 mt-12 md:mt-24">
+        <div className="col-span-12 md:col-span-10 md:col-start-1 mt-2 md:mt-4">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif leading-[1.1] tracking-tight">
-                Hi, I’m <span className="text-blue-600 underline decoration-2 underline-offset-4 cursor-pointer hover:bg-blue-100 transition-colors px-1 rounded">{profileData.profile.name.split(' ')[0]}</span> — a 
-                <span className="italic"> Data Analyst</span> & <span className="italic">ML Engineer</span> with a passion for turning raw data into 
-                <span className="text-orange-500 underline decoration-2 underline-offset-4 cursor-pointer hover:bg-orange-100 transition-colors px-1 rounded"> meaningful stories</span>.
+                Hi, I’m <span className="bg-black text-off-white px-2 underline decoration-2 underline-offset-4">{profileData.profile.name.split(' ')[0]}</span> — a 
+                <span className="italic"> Data Analyst</span> & <span className="italic">ML Engineer</span> with a passion for turning raw data into meaningful stories.
                 <br className="hidden md:block" />
-                <span className="mt-4 block">
-                    Currently building predictive models and interactive dashboards using 
-                    <span className="text-purple-600 underline decoration-2 underline-offset-4 cursor-pointer hover:bg-purple-100 transition-colors px-1 rounded"> Python</span>, 
-                    <span className="text-purple-600 underline decoration-2 underline-offset-4 cursor-pointer hover:bg-purple-100 transition-colors px-1 rounded"> Tableau</span>, and 
-                    <span className="text-purple-600 underline decoration-2 underline-offset-4 cursor-pointer hover:bg-purple-100 transition-colors px-1 rounded"> SQL</span>.
+                <span className="mt-4 block text-2xl md:text-3xl font-normal leading-snug">
+                    Currently building predictive models and interactive dashboards using Python, Tableau, and SQL.
                 </span>
             </h1>
         </div>
       </Layout>
 
       {/* Infinite Marquee - Full Width */}
-      <div className="w-full mt-auto pt-24 pb-12 overflow-hidden flex relative z-10">
-        <motion.div 
-            className="flex items-center whitespace-nowrap"
-            animate={{ x: [0, -1000] }}
-            transition={{ 
-                repeat: Infinity, 
-                ease: "linear", 
-                duration: 20 
-            }}
+      <div className="w-full mt-2 md:mt-3 pt-3 pb-4 overflow-hidden relative z-10">
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-off-white via-off-white/70 to-transparent"></div>
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-off-white via-off-white/70 to-transparent"></div>
+        <motion.div
+          className="flex items-center whitespace-nowrap"
+          animate={{ x: ["0%", "-50%"] }}
+          transition={{
+            repeat: Infinity,
+            repeatType: "loop",
+            ease: "linear",
+            duration: 16,
+          }}
         >
-            {marqueeContent}
-            {marqueeContent}
-            {marqueeContent}
-            {marqueeContent}
+          {marqueeContent}
+          {marqueeContent}
         </motion.div>
       </div>
 
-      {/* Footer Meta - Absolute Bottom */}
-      <div className="absolute bottom-8 left-0 w-full px-6 md:px-12 flex justify-between items-end border-t border-black/5 pt-4">
+      {/* Footer Meta */}
+      <div className="w-full mt-2 md:mt-3 px-6 md:px-12 flex justify-between items-end border-t border-black/5 pt-3">
           <div>
             <div className="overflow-hidden">
               <MaskText className="text-sm font-sans uppercase tracking-widest text-dim-grey">Welcome</MaskText>

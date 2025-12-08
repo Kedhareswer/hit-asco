@@ -21,9 +21,12 @@ export const Contact = () => {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
-                className="aspect-square bg-silver/20 w-full rounded-sm relative overflow-hidden"
+                className="aspect-square w-full rounded-sm relative overflow-hidden"
              >
-                <div className="absolute inset-0 bg-gradient-to-bl from-green-900/40 to-black/80"></div>
+                <div 
+                  className="absolute inset-0 bg-center bg-cover"
+                  style={{ backgroundImage: "url('/contact.jpg')" }}
+                ></div>
              </motion.div>
         </div>
 
